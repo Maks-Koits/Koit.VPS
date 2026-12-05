@@ -11,6 +11,6 @@ COPY clear_db.py .
 # Создаем директорию для данных
 RUN mkdir -p /data
 
-EXPOSE 5000
+EXPOSE 5005
 
 CMD ["python", "app.py"]

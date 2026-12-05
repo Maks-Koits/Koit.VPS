@@ -39,7 +39,7 @@ analytics/
 Настраиваются в `docker-compose.yaml`:
 
 - `DATABASE_PATH` - путь к SQLite БД (по умолчанию: `/data/analytics.db`)
-- `PORT` - порт Flask (по умолчанию: `5000`)
+- `PORT` - порт Flask (по умолчанию: `5005`)
 - `LOG_LEVEL` - уровень логирования (по умолчанию: `INFO`)
 
 ## Данные
