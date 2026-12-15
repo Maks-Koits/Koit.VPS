@@ -8,9 +8,9 @@
    ```
 
 2. **Проверка работы:**
-   - Откройте сайт: https://maks-koits.cv
+   - Откройте сайт: https://maks-koits.site
    - JavaScript трекер автоматически отправит данные о посещении
-   - Откройте статистику: https://analytics.maks-koits.cv/stats
+   - Откройте статистику: https://analytics.maks-koits.site/stats
 
 ## Что собирается
 
@@ -50,10 +50,10 @@
 ### JSON API:
 ```bash
 # Статистика за последние 30 дней
-curl https://analytics.maks-koits.cv/api/stats?days=30
+curl https://analytics.maks-koits.site/api/stats?days=30
 
 # Статистика за последние 7 дней
-curl https://analytics.maks-koits.cv/api/stats?days=7
+curl https://analytics.maks-koits.site/api/stats?days=7
 ```
 
 Ответ:
@@ -113,7 +113,7 @@ curl https://analytics.maks-koits.cv/api/stats?days=7
 
 Проверка здоровья сервиса:
 ```bash
-curl https://analytics.maks-koits.cv/health
+curl https://analytics.maks-koits.site/health
 ```
 
 Просмотр логов:

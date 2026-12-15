@@ -1,4 +1,4 @@
-# Analytics Service для maks-koits.cv
+# Analytics Service для maks-koits.site
 
 Легковесный сервис аналитики для отслеживания посещений сайта.
 
@@ -16,7 +16,7 @@
 ## Использование
 
 ### Веб-интерфейс
-Откройте `https://analytics.maks-koits.cv/stats` для просмотра статистики.
+Откройте `https://analytics.maks-koits.site/stats` для просмотра статистики.
 
 ### API Endpoints
 

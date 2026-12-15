@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Легковесный сервис аналитики для maks-koits.cv
+Легковесный сервис аналитики для maks-koits.site
 Собирает статистику посещений, IP адреса, страны, страницы и т.д.
 """
 
@@ -36,7 +36,7 @@ app.config['LOG_LEVEL'] = os.environ.get('LOG_LEVEL', 'INFO')
 
 # Включаем CORS для JavaScript трекера
 CORS(app, resources={
-    r"/track": {"origins": ["https://maks-koits.cv", "https://cv.maks-koits.cv", "http://localhost:*"]},
+    r"/track": {"origins": ["https://maks-koits.site", "https://cv.maks-koits.site", "http://localhost:*"]},
     r"/api/*": {"origins": "*"}
 })
 
@@ -50,7 +50,7 @@ STATS_TEMPLATE = """
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Статистика посещений - maks-koits.cv</title>
+    <title>Статистика посещений - maks-koits.site</title>
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
         body {
@@ -145,7 +145,7 @@ STATS_TEMPLATE = """
 </head>
 <body>
     <div class="container">
-        <h1>📊 Статистика посещений maks-koits.cv</h1>
+        <h1>📊 Статистика посещений maks-koits.site</h1>
         
         <div class="stats-grid">
             <div class="stat-card">

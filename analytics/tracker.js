@@ -1,5 +1,5 @@
 /**
- * Легковесный JavaScript трекер для maks-koits.cv
+ * Легковесный JavaScript трекер для maks-koits.site
  * Отправляет данные о посещениях на сервер аналитики
  */
 
@@ -7,7 +7,7 @@
     'use strict';
     
     // URL сервера аналитики
-    const ANALYTICS_URL = 'https://analytics.maks-koits.cv/track';
+    const ANALYTICS_URL = 'https://analytics.maks-koits.site/track';
     
     // Собираем данные о посещении
     const trackData = {

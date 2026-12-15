@@ -14,12 +14,12 @@
    ```
 
 3. **Проверьте работу:**
-   - Откройте https://analytics.maks-koits.cv/health (должен вернуть `{"status": "ok"}`)
-   - Откройте https://analytics.maks-koits.cv/stats (должен показать интерфейс статистики)
+   - Откройте https://analytics.maks-koits.site/health (должен вернуть `{"status": "ok"}`)
+   - Откройте https://analytics.maks-koits.site/stats (должен показать интерфейс статистики)
 
 4. **Проверьте трекинг:**
-   - Откройте https://maks-koits.cv
-   - Откройте https://analytics.maks-koits.cv/stats - должно появиться новое посещение
+   - Откройте https://maks-koits.site
+   - Откройте https://analytics.maks-koits.site/stats - должно появиться новое посещение
 
 ## Структура файлов
 
@@ -72,7 +72,7 @@ docker-compose up -d analytics
 1. **Трекер не отправляет данные:**
    - Проверьте консоль браузера (F12) на ошибки
    - Проверьте CORS настройки
-   - Проверьте доступность https://analytics.maks-koits.cv/track
+   - Проверьте доступность https://analytics.maks-koits.site/track
 
 2. **Не определяется страна:**
    - Проверьте доступность ip-api.com из контейнера

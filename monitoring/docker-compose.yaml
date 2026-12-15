@@ -36,13 +36,13 @@ services:
     env_file:
       - ./grafana/config.monitoring
     environment:
-      GF_SERVER_ROOT_URL: 'https://grafana.maks-koits.cv/'
-      GF_SERVER_DOMAIN: 'grafana.maks-koits.cv'
+      GF_SERVER_ROOT_URL: 'https://grafana.maks-koits.site/'
+      GF_SERVER_DOMAIN: 'grafana.maks-koits.site'
       TZ: 'Europe/Minsk'
-      VIRTUAL_HOST: 'grafana.maks-koits.cv'
+      VIRTUAL_HOST: 'grafana.maks-koits.site'
       VIRTUAL_PORT: '3000'
       VIRTUAL_NETWORK: 'net'
-      LETSENCRYPT_HOST: 'grafana.maks-koits.cv'
+      LETSENCRYPT_HOST: 'grafana.maks-koits.site'
       LETSENCRYPT_EMAIL: 'mix256@gmail.com'
     restart: unless-stopped
     networks:
