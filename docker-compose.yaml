@@ -50,7 +50,7 @@ services:
     depends_on:
       - nginx-proxy
     volumes:
-      - /app/Koit.VPS/maks-koits.cv:/usr/share/nginx/html:ro
+      - /app/Koit.VPS/maks-koits.site:/usr/share/nginx/html:ro
       - /etc/localtime:/etc/localtime:ro
       - /app/Koit.VPS/config_nginx/default.conf:/etc/nginx/conf.d/default.conf:ro
     environment:
