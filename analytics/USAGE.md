@@ -118,7 +118,7 @@ curl https://analytics.maks-koits.site/health
 
 Просмотр логов:
 ```bash
-docker logs maks-koits-cv-analytics
+docker logs maks-koits-site-analytics
 ```
 
 ## Резервное копирование

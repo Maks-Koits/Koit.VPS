@@ -9,7 +9,7 @@ sqlite3 /app/analytics_data/analytics.db "DELETE FROM visits;"
 
 Или через docker:
 ```bash
-docker exec maks-koits-cv-analytics sqlite3 /data/analytics.db "DELETE FROM visits;"
+docker exec maks-koits-site-analytics sqlite3 /data/analytics.db "DELETE FROM visits;"
 ```
 
 ## Способ 2: Удалить файл БД (будет создан заново)
@@ -53,7 +53,7 @@ print("База данных очищена!")
 
 Запуск:
 ```bash
-docker exec maks-koits-cv-analytics python /app/clear_db.py
+docker exec maks-koits-site-analytics python /app/clear_db.py
 ```
 
 ## Проверка количества записей
@@ -64,7 +64,7 @@ sqlite3 /app/analytics_data/analytics.db "SELECT COUNT(*) FROM visits;"
 
 Или через docker:
 ```bash
-docker exec maks-koits-cv-analytics sqlite3 /data/analytics.db "SELECT COUNT(*) FROM visits;"
+docker exec maks-koits-site-analytics sqlite3 /data/analytics.db "SELECT COUNT(*) FROM visits;"
 ```
 
 ## Резервное копирование перед очисткой

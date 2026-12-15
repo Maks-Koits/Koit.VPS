@@ -10,7 +10,7 @@
 
 2. **Проверьте логи:**
    ```bash
-   docker logs -f maks-koits-cv-analytics
+   docker logs -f maks-koits-site-analytics
    ```
 
 3. **Проверьте работу:**
@@ -87,7 +87,7 @@ docker-compose up -d analytics
 
 Проверка использования ресурсов:
 ```bash
-docker stats maks-koits-cv-analytics
+docker stats maks-koits-site-analytics
 ```
 
 Ожидаемое потребление:

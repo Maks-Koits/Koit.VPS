@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Скрипт для очистки базы данных аналитики
-Использование: docker exec maks-koits-cv-analytics python3 /app/clear_db.py
+Использование: docker exec maks-koits-site-analytics python3 /app/clear_db.py
 """
 
 import sqlite3

@@ -2,7 +2,7 @@
 services:
   nginx-proxy:
     image: nginxproxy/nginx-proxy:alpine
-    container_name: 'maks-koits-cv-nginx-proxy'
+    container_name: 'maks-koits-site-nginx-proxy'
     volumes:
       - /app/config/html:/usr/share/nginx/html
       - /app/config/dhparam:/etc/nginx/dhparam
@@ -24,7 +24,7 @@ services:
 
   acme:
     image: nginxproxy/acme-companion:latest
-    container_name: 'maks-koits-cv-nginx-proxy-acme'
+    container_name: 'maks-koits-site-nginx-proxy-acme'
     depends_on:
       - nginx-proxy
     volumes:
@@ -38,15 +38,15 @@ services:
       - /app/config/acme:/etc/acme.sh
       - /var/run/docker.sock:/var/run/docker.sock:ro
     environment:
-      NGINX_PROXY_CONTAINER: 'maks-koits-cv-nginx-proxy'
+      NGINX_PROXY_CONTAINER: 'maks-koits-site-nginx-proxy'
       DEFAULT_EMAIL: 'mix256@gmail.com'
     restart: always
     networks:
       - net
 
-  maks-koits-cv.maks-koit:
+  maks-koits-site.maks-koit:
     image: nginx:alpine
-    container_name: 'maks-koits-cv'
+    container_name: 'maks-koits-site'
     depends_on:
       - nginx-proxy
     volumes:
@@ -64,7 +64,7 @@ services:
 
   salary.maks-koits.site:
     image: nginx:alpine
-    container_name: 'maks-koits-cv-salary'
+    container_name: 'maks-koits-site-salary'
     depends_on:
       - nginx-proxy
     volumes:
@@ -81,7 +81,7 @@ services:
 
   portainer:
     image: portainer/portainer-ce:alpine
-    container_name: 'maks-koits-cv-portainer'
+    container_name: 'maks-koits-site-portainer'
     depends_on:
       - nginx-proxy
     volumes:
@@ -123,7 +123,7 @@ services:
     build:
       context: ./analytics
       dockerfile: Dockerfile
-    container_name: 'maks-koits-cv-analytics'
+    container_name: 'maks-koits-site-analytics'
     depends_on:
       - nginx-proxy
     volumes:
@@ -143,7 +143,7 @@ services:
 
 #  openvscode-server:
 #    image: gitpod/openvscode-server:latest
-#    container_name: 'openvscode_maks-koits-cv'
+#    container_name: 'openvscode_maks-koits-site'
 #    environment:
 #      VIRTUAL_HOST: 'openvscode.maks-koits.site'
 #      VIRTUAL_PORT: '3000'
