@@ -28,7 +28,7 @@ analytics/
 ├── app.py              # Основное Flask приложение
 ├── Dockerfile          # Docker образ
 ├── requirements.txt    # Python зависимости
-├── tracker.js          # JavaScript трекер (копируется в maks-koits.cv/js/)
+├── tracker.js          # JavaScript трекер (копируется в maks-koits.site/js/)
 ├── README.md           # Документация
 ├── USAGE.md            # Инструкция по использованию
 └── DEPLOY.md           # Инструкция по развертыванию
